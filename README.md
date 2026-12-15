@@ -1,5 +1,5 @@
 # Databricks-learning
-# Databricks Data Engineer Interview Prep (30 Mins/Day)
+# Databricks Data Engineer Practice (30 Mins/Day)
 
 ## Progress Tracker
 
